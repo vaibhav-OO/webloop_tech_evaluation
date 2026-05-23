@@ -1,8 +1,3 @@
-/**
- * loginPage.ts
- * Page Object Model for the Login screen.
- */
-
 import { Page, expect } from "@playwright/test";
 
 export class LoginPage {
