@@ -1,0 +1,44 @@
+[
+  {
+    "testName": "TC-01 | Web Application – Implement user authentication is in To Do with Feature + High Priority tags",
+    "project": "Web Application",
+    "taskTitle": "Implement user authentication",
+    "expectedColumn": "To Do",
+    "expectedTags": ["Feature", "High Priority"]
+  },
+  {
+    "testName": "TC-02 | Web Application – Fix navigation bug is in To Do with Bug tag",
+    "project": "Web Application",
+    "taskTitle": "Fix navigation bug",
+    "expectedColumn": "To Do",
+    "expectedTags": ["Bug"]
+  },
+  {
+    "testName": "TC-03 | Web Application – Design system updates is in In Progress with Design tag",
+    "project": "Web Application",
+    "taskTitle": "Design system updates",
+    "expectedColumn": "In Progress",
+    "expectedTags": ["Design"]
+  },
+  {
+    "testName": "TC-04 | Mobile Application – Push notification system is in To Do with Feature tag",
+    "project": "Mobile Application",
+    "taskTitle": "Push notification system",
+    "expectedColumn": "To Do",
+    "expectedTags": ["Feature"]
+  },
+  {
+    "testName": "TC-05 | Mobile Application – Offline mode is in In Progress with Feature + High Priority tags",
+    "project": "Mobile Application",
+    "taskTitle": "Offline mode",
+    "expectedColumn": "In Progress",
+    "expectedTags": ["Feature", "High Priority"]
+  },
+  {
+    "testName": "TC-06 | Mobile Application – App icon design is in Done with Design tag",
+    "project": "Mobile Application",
+    "taskTitle": "App icon design",
+    "expectedColumn": "Done",
+    "expectedTags": ["Design"]
+  }
+]

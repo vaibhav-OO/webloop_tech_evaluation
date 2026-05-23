@@ -1,0 +1,19 @@
+{
+  "name": "loop-technical-evaluation",
+  "version": "1.0.0",
+  "description": "Data-driven Playwright test suite for the Loop Technical Evaluation",
+  "scripts": {
+    "start": "tsx tests/pages/loginPage.ts",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^22.19.19",
+    "tsx": "^4.22.3",
+    "typescript": "^5.9.3"
+  }
+}
